@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Live reference for HTML media tags and HTML5 browser APIs — audio, video, iframe, local storage, session storage and drag and drop.">
+  <title>Media &amp; APIs | HTML Fundamentals Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site">
+    <div class="bar">
+      <div class="brand"><span class="dot"></span> HTML&nbsp;Fundamentals&nbsp;Lab</div>
+      <nav class="main" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="text-structure.html">Text &amp; Structure</a></li>
+          <li><a href="forms.html">Forms</a></li>
+          <li><a href="tables.html">Tables</a></li>
+          <li><a href="media-api.html" class="active">Media &amp; APIs</a></li>
+        </ul>
+      </nav>
+      <a class="cta-btn" href="https://github.com/baig876561/baig-internship" target="_blank">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+
+      <section class="hero" style="padding:36px 40px;">
+        <span class="eyebrow">// Lab 04</span>
+        <h1>Media &amp; HTML5 APIs</h1>
+        <p class="lead"><code>&lt;audio&gt;</code>, <code>&lt;video&gt;</code>, <code>&lt;iframe&gt;</code> — plus two APIs you'll actually reach for: Local Storage and Session Storage, wired up so you can type into them and see the state persist.</p>
+      </section>
+
+      <section class="block">
+        <div class="section-head"><span class="chip cyan">01</span><h2>Video &amp; Audio</h2></div>
+        <p class="desc">Both use a <code>&lt;source&gt;</code> child so the browser can pick a format it supports.</p>
+        <div class="grid-2">
+          <div>
+            <span class="panel-label">Video</span>
+            <video controls width="100%" poster="">
+              <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div>
+            <span class="panel-label">Audio</span>
+            <audio controls style="width:100%;">
+              <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+              Your browser does not support the audio tag.
+            </audio>
+          </div>
+        </div>
+        <div class="tag-row"><span class="tag">&lt;video&gt;</span><span class="tag">&lt;audio&gt;</span><span class="tag">&lt;source&gt;</span></div>
+      </section>
+
+      <section class="block">
+        <div class="section-head"><span class="chip cyan">02</span><h2>Embedding with &lt;iframe&gt;</h2></div>
+        <p class="desc">An <code>&lt;iframe&gt;</code> embeds another page inside this one — commonly used for maps and videos.</p>
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=72.28%2C30.02%2C72.42%2C30.10&layer=mapnik"
+          width="100%" height="320" style="border:1px solid var(--line); border-radius:10px;"
+          title="Map of Vehari, Pakistan" loading="lazy">
+        </iframe>
+      </section>
+
+      <section class="block">
+        <div class="section-head"><span class="chip green">03</span><h2>Local Storage — Sticky Notes</h2></div>
+        <p class="desc">Text you save here is written to <code>localStorage</code>, so it's still there after you close the tab and come back.</p>
+        <div class="field">
+          <label for="noteInput">Write a note</label>
+          <textarea id="noteInput" rows="3" placeholder="e.g. Submit HTML project to professor by Friday"></textarea>
+        </div>
+        <div style="display:flex; gap:12px; margin:12px 0;">
+          <button class="btn primary" type="button" onclick="saveNote()">Save note</button>
+          <button class="btn ghost" type="button" onclick="clearNote()">Clear</button>
+        </div>
+        <div class="storage-box" id="noteDisplay">No note saved yet.</div>
+      </section>
+
+      <section class="block">
+        <div class="section-head"><span class="chip green">04</span><h2>Session Storage — Page Visit Counter</h2></div>
+        <p class="desc">This count lives in <code>sessionStorage</code>: it survives a page refresh but resets once you close the tab, unlike <code>localStorage</code> which survives forever.</p>
+        <div class="storage-box" id="visitCount">Counting...</div>
+      </section>
+
+      <section class="block">
+        <div class="section-head"><span class="chip">05</span><h2>Drag &amp; Drop</h2></div>
+        <p class="desc">Drag the chip into the drop zone.</p>
+        <div style="display:flex; gap:20px; flex-wrap:wrap; align-items:center;">
+          <div id="dragItem" class="tag" draggable="true" style="padding:10px 16px; cursor:grab;" ondragstart="event.dataTransfer.setData('text','moved')">⬛ Drag me</div>
+          <div id="dropZone" class="storage-box" style="flex:1; min-width:200px; text-align:center;"
+               ondrop="handleDrop(event)" ondragover="event.preventDefault()">Drop here</div>
+        </div>
+      </section>
+
+      <aside class="note">
+        <strong>Note on the difference:</strong> Local Storage keeps data indefinitely (until code or the user clears it). Session Storage keeps data only for the current browser tab session. Both store strings only — objects need <code>JSON.stringify</code> / <code>JSON.parse</code>.
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>&copy; 2026 Hafiz Faraz Ahmad — HTML Fundamentals Lab</span>
+      <span><a href="https://github.com/baig876561/baig-internship" target="_blank">github.com/baig876561/baig-internship</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

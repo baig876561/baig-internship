@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Live reference for HTML text and structure tags — headings, lists, formatting, links, images, and semantic layout.">
+  <title>Text &amp; Structure | HTML Fundamentals Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site">
+    <div class="bar">
+      <div class="brand"><span class="dot"></span> HTML&nbsp;Fundamentals&nbsp;Lab</div>
+      <nav class="main" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="text-structure.html" class="active">Text &amp; Structure</a></li>
+          <li><a href="forms.html">Forms</a></li>
+          <li><a href="tables.html">Tables</a></li>
+          <li><a href="media-api.html">Media &amp; APIs</a></li>
+        </ul>
+      </nav>
+      <a class="cta-btn" href="https://github.com/baig876561/baig-internship" target="_blank">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+
+      <section class="hero" style="padding:36px 40px;">
+        <span class="eyebrow">// Lab 01</span>
+        <h1>Text &amp; Structure</h1>
+        <p class="lead">Headings, paragraphs, links, images, lists, text formatting, entities — and the semantic tags (<code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, <code>&lt;footer&gt;</code>) this very page is built from.</p>
+      </section>
+
+      <!-- Headings & paragraphs -->
+      <section class="block" id="headings">
+        <div class="section-head"><span class="chip cyan">01</span><h2>Headings &amp; Paragraphs</h2></div>
+        <p class="desc">Six heading levels (<code>&lt;h1&gt;</code>–<code>&lt;h6&gt;</code>) set the document outline; <code>&lt;p&gt;</code> holds body text.</p>
+        <div class="inspector">
+          <div class="render">
+            <span class="panel-label">Rendered</span>
+            <h1 style="font-size:1.6rem;margin-bottom:.2em;">Heading 1</h1>
+            <h2 style="font-size:1.3rem;margin-bottom:.2em;">Heading 2</h2>
+            <h3 style="margin-bottom:.2em;">Heading 3</h3>
+            <p style="margin:.6em 0 0;">A paragraph is the default block of running text. This one exists to show line height and spacing in context.</p>
+          </div>
+          <div class="code">
+&lt;<span class="tagname">h1</span>&gt;Heading 1&lt;/<span class="tagname">h1</span>&gt;
+&lt;<span class="tagname">h2</span>&gt;Heading 2&lt;/<span class="tagname">h2</span>&gt;
+&lt;<span class="tagname">h3</span>&gt;Heading 3&lt;/<span class="tagname">h3</span>&gt;
+&lt;<span class="tagname">p</span>&gt;A paragraph is the
+  default block of running
+  text.&lt;/<span class="tagname">p</span>&gt;
+          </div>
+        </div>
+        <div class="tag-row">
+          <span class="tag">&lt;h1&gt;–&lt;h6&gt;</span><span class="tag">&lt;p&gt;</span>
+        </div>
+      </section>
+
+      <!-- Links, images, buttons, div/span, br/hr -->
+      <section class="block" id="core-tags">
+        <div class="section-head"><span class="chip cyan">02</span><h2>Links, Images, Buttons &amp; Containers</h2></div>
+        <p class="desc"><code>&lt;a&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;button&gt;</code>, <code>&lt;div&gt;</code>, <code>&lt;span&gt;</code>, <code>&lt;br&gt;</code> and <code>&lt;hr&gt;</code> in one card.</p>
+        <div class="inspector">
+          <div class="render">
+            <span class="panel-label">Rendered</span>
+            <p>
+              This sentence has a <a href="https://github.com/baig876561/baig-internship" target="_blank" title="Opens repository in a new tab">hyperlink</a> and
+              a <span style="color:var(--accent-2);font-weight:600;">span-styled</span> word inside a normal flow.
+            </p>
+            <br>
+            <div style="border:1px dashed var(--line);padding:10px;border-radius:8px;">This whole box is one &lt;div&gt; container.</div>
+            <hr class="hr-demo">
+            <button class="btn primary" type="button" onclick="alert('Button clicked — this uses the button tag with an onclick handler.')">Click Me</button>
+          </div>
+          <div class="code">
+&lt;<span class="tagname">a</span> <span class="attr">href</span>="url" <span class="attr">target</span>="_blank"
+   <span class="attr">title</span>="tooltip text"&gt;
+  hyperlink
+&lt;/<span class="tagname">a</span>&gt;
+
+&lt;<span class="tagname">span</span> <span class="attr">style</span>="color:orange"&gt;
+  span-styled
+&lt;/<span class="tagname">span</span>&gt;
+
+&lt;<span class="tagname">br</span>&gt;
+
+&lt;<span class="tagname">div</span>&gt;...container...&lt;/<span class="tagname">div</span>&gt;
+&lt;<span class="tagname">hr</span>&gt;
+
+&lt;<span class="tagname">button</span> <span class="attr">type</span>="button"&gt;
+  Click Me
+&lt;/<span class="tagname">button</span>&gt;
+          </div>
+        </div>
+        <p style="margin-top:12px;">Image tag, with required <code>alt</code> text for accessibility:</p>
+        <img src="https://raw.githubusercontent.com/github/explore/main/topics/html/html.png" alt="HTML5 logo icon" width="90" title="The HTML5 logo">
+        <div class="tag-row">
+          <span class="tag">&lt;a&gt;</span><span class="tag">&lt;img&gt;</span><span class="tag">&lt;button&gt;</span><span class="tag">&lt;div&gt;</span><span class="tag">&lt;span&gt;</span><span class="tag">&lt;br&gt;</span><span class="tag">&lt;hr&gt;</span>
+        </div>
+      </section>
+
+      <!-- Lists -->
+      <section class="block" id="lists">
+        <div class="section-head"><span class="chip cyan">03</span><h2>Lists</h2></div>
+        <p class="desc"><code>&lt;ul&gt;</code> for unordered, <code>&lt;ol&gt;</code> for ordered, <code>&lt;li&gt;</code> for every item.</p>
+        <div class="inspector">
+          <div class="render">
+            <span class="panel-label">Rendered</span>
+            <div class="grid-2">
+              <div>
+                <strong>Unordered</strong>
+                <ul>
+                  <li>HTML — structure</li>
+                  <li>CSS — style</li>
+                  <li>JavaScript — behaviour</li>
+                </ul>
+              </div>
+              <div>
+                <strong>Ordered</strong>
+                <ol>
+                  <li>Write the markup</li>
+                  <li>Style it</li>
+                  <li>Ship it</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+          <div class="code">
+&lt;<span class="tagname">ul</span>&gt;
+  &lt;<span class="tagname">li</span>&gt;HTML&lt;/<span class="tagname">li</span>&gt;
+  &lt;<span class="tagname">li</span>&gt;CSS&lt;/<span class="tagname">li</span>&gt;
+&lt;/<span class="tagname">ul</span>&gt;
+
+&lt;<span class="tagname">ol</span>&gt;
+  &lt;<span class="tagname">li</span>&gt;Write markup&lt;/<span class="tagname">li</span>&gt;
+  &lt;<span class="tagname">li</span>&gt;Style it&lt;/<span class="tagname">li</span>&gt;
+&lt;/<span class="tagname">ol</span>&gt;
+          </div>
+        </div>
+        <div class="tag-row"><span class="tag">&lt;ul&gt;</span><span class="tag">&lt;ol&gt;</span><span class="tag">&lt;li&gt;</span></div>
+      </section>
+
+      <!-- Text formatting -->
+      <section class="block" id="formatting">
+        <div class="section-head"><span class="chip cyan">04</span><h2>Text Formatting</h2></div>
+        <p class="desc">Semantic emphasis tags vs. purely visual ones, plus small text, highlight, super/subscript.</p>
+        <div class="inspector">
+          <div class="render">
+            <span class="panel-label">Rendered</span>
+            <p>
+              <strong>Strong</strong> marks real importance, while <b>bold</b> is purely visual.
+              <em>Emphasis</em> changes meaning, while <i>italic</i> is just a style.
+              <small>Small text</small> for fine print, and a <mark>highlighted</mark> phrase.
+              Water is H<sub>2</sub>O, and 10<sup>3</sup> is one thousand.
+            </p>
+          </div>
+          <div class="code">
+&lt;<span class="tagname">strong</span>&gt;Strong&lt;/<span class="tagname">strong</span>&gt;
+&lt;<span class="tagname">b</span>&gt;bold&lt;/<span class="tagname">b</span>&gt;
+&lt;<span class="tagname">em</span>&gt;Emphasis&lt;/<span class="tagname">em</span>&gt;
+&lt;<span class="tagname">i</span>&gt;italic&lt;/<span class="tagname">i</span>&gt;
+&lt;<span class="tagname">small</span>&gt;fine print&lt;/<span class="tagname">small</span>&gt;
+&lt;<span class="tagname">mark</span>&gt;highlighted&lt;/<span class="tagname">mark</span>&gt;
+H&lt;<span class="tagname">sub</span>&gt;2&lt;/<span class="tagname">sub</span>&gt;O
+10&lt;<span class="tagname">sup</span>&gt;3&lt;/<span class="tagname">sup</span>&gt;
+          </div>
+        </div>
+        <div class="tag-row">
+          <span class="tag">&lt;strong&gt;</span><span class="tag">&lt;b&gt;</span><span class="tag">&lt;em&gt;</span><span class="tag">&lt;i&gt;</span><span class="tag">&lt;small&gt;</span><span class="tag">&lt;mark&gt;</span><span class="tag">&lt;sup&gt;</span><span class="tag">&lt;sub&gt;</span>
+        </div>
+      </section>
+
+      <!-- Entities -->
+      <section class="block" id="entities">
+        <div class="section-head"><span class="chip cyan">05</span><h2>HTML Entities</h2></div>
+        <p class="desc">Reserved characters need an escape sequence so the browser prints them instead of parsing them as markup.</p>
+        <table>
+          <thead>
+            <tr><th>Entity</th><th>Renders as</th><th>Meaning</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>&amp;nbsp;</code></td><td>(space)</td><td>Non&nbsp;breaking space</td></tr>
+            <tr><td><code>&amp;lt;</code></td><td>&lt;</td><td>Less than</td></tr>
+            <tr><td><code>&amp;gt;</code></td><td>&gt;</td><td>Greater than</td></tr>
+            <tr><td><code>&amp;amp;</code></td><td>&amp;</td><td>Ampersand</td></tr>
+            <tr><td><code>&amp;copy;</code></td><td>&copy;</td><td>Copyright</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Semantic layout note -->
+      <aside class="note">
+        <strong>Semantic layout in use on this page:</strong> the sticky bar above is a <code>&lt;header&gt;</code> containing <code>&lt;nav&gt;</code>; everything you're reading sits inside <code>&lt;main&gt;</code>, broken into <code>&lt;section&gt;</code> blocks; this callout is an <code>&lt;aside&gt;</code>; and the page ends with a <code>&lt;footer&gt;</code>. An <code>&lt;article&gt;</code> is used on the home page for the four lab cards, since each is self-contained content.
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>&copy; 2026 Hafiz Faraz Ahmad — HTML Fundamentals Lab</span>
+      <span><a href="https://github.com/baig876561/baig-internship" target="_blank">github.com/baig876561/baig-internship</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>

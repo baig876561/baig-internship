@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Live reference for HTML forms — every input type, fieldset, select, and form attributes.">
+  <title>Forms | HTML Fundamentals Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site">
+    <div class="bar">
+      <div class="brand"><span class="dot"></span> HTML&nbsp;Fundamentals&nbsp;Lab</div>
+      <nav class="main" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="text-structure.html">Text &amp; Structure</a></li>
+          <li><a href="forms.html" class="active">Forms</a></li>
+          <li><a href="tables.html">Tables</a></li>
+          <li><a href="media-api.html">Media &amp; APIs</a></li>
+        </ul>
+      </nav>
+      <a class="cta-btn" href="https://github.com/baig876561/baig-internship" target="_blank">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+
+      <section class="hero" style="padding:36px 40px;">
+        <span class="eyebrow">// Lab 02</span>
+        <h1>Forms</h1>
+        <p class="lead">A student-registration form built to exercise every input type worth knowing, plus <code>&lt;fieldset&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;select&gt;</code>, <code>&lt;textarea&gt;</code>, and the attributes that control validation and state.</p>
+      </section>
+
+      <section class="block">
+        <div class="section-head"><span class="chip cyan">FORM</span><h2>Student Registration</h2></div>
+        <p class="desc">Submitting is intercepted by JavaScript (no backend attached) so you can see every field's value collected on submit — this demonstrates <code>action</code> / <code>method</code> without actually posting anywhere.</p>
+
+        <form class="demo-form" id="regForm" action="#" method="post">
+
+          <fieldset>
+            <legend>Personal details</legend>
+            <div class="row-2">
+              <div class="field">
+                <label for="fullname">Full name <span class="req">*</span></label>
+                <input type="text" id="fullname" name="fullname" placeholder="e.g. Hafiz Faraz Ahmad" required>
+              </div>
+              <div class="field">
+                <label for="email">Email <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label for="password">Password <span class="req">*</span></label>
+                <input type="password" id="password" name="password" placeholder="••••••••" required>
+              </div>
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="03XX-XXXXXXX">
+              </div>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label for="dob">Date of birth</label>
+                <input type="date" id="dob" name="dob">
+              </div>
+              <div class="field">
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" min="16" max="60" value="21">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Academic details</legend>
+            <div class="row-2">
+              <div class="field">
+                <label for="regno">Registration number <span title="Assigned automatically — cannot be edited">(read-only)</span></label>
+                <input type="text" id="regno" name="regno" value="FA22-BSE-XXX" readonly>
+              </div>
+              <div class="field">
+                <label for="program">Program</label>
+                <select id="program" name="program">
+                  <option value="" disabled selected>Select a program</option>
+                  <option value="bse">BS Software Engineering</option>
+                  <option value="bscs">BS Computer Science</option>
+                  <option value="bsit">BS Information Technology</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="skills">Skills (multiple allowed)</label>
+              <select id="skills" name="skills" multiple size="4">
+                <option value="html" selected>HTML</option>
+                <option value="css" selected>CSS</option>
+                <option value="js">JavaScript</option>
+                <option value="react">React</option>
+                <option value="node">Node.js</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cv">Upload CV</label>
+              <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Preferences</legend>
+            <div class="field">
+              <label>Gender</label>
+              <div class="check-row"><input type="radio" id="male" name="gender" value="male" checked><label for="male" style="color:var(--text);">Male</label></div>
+              <div class="check-row"><input type="radio" id="female" name="gender" value="female"><label for="female" style="color:var(--text);">Female</label></div>
+            </div>
+            <div class="field">
+              <label>Interests</label>
+              <div class="check-row"><input type="checkbox" id="webdev" name="interests" value="webdev" checked><label for="webdev" style="color:var(--text);">Web Development</label></div>
+              <div class="check-row"><input type="checkbox" id="ecom" name="interests" value="ecommerce" checked><label for="ecom" style="color:var(--text);">E-commerce</label></div>
+              <div class="check-row"><input type="checkbox" id="ai" name="interests" value="ai"><label for="ai" style="color:var(--text);">AI / ML</label></div>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label for="portfolio">Portfolio URL</label>
+                <input type="url" id="portfolio" name="portfolio" placeholder="https://...">
+              </div>
+              <div class="field">
+                <label for="color">Favourite colour</label>
+                <input type="color" id="color" name="color" value="#29d3ff">
+              </div>
+            </div>
+            <div class="field">
+              <label for="budget">Monthly project budget: <span id="budgetOut">5000</span> PKR</label>
+              <input type="range" id="budget" name="budget" min="1000" max="20000" step="500" value="5000" oninput="document.getElementById('budgetOut').textContent=this.value">
+            </div>
+            <div class="field">
+              <label for="notes">Additional notes</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Anything else the professor should know?"></textarea>
+            </div>
+            <div class="check-row">
+              <input type="checkbox" id="terms" name="terms" required>
+              <label for="terms" style="color:var(--text);">I confirm the information above is accurate <span class="req">*</span></label>
+            </div>
+          </fieldset>
+
+          <div style="display:flex; gap:14px;">
+            <button type="submit" class="btn primary">Submit registration</button>
+            <button type="reset" class="btn ghost">Reset form</button>
+          </div>
+        </form>
+
+        <div id="formOutput" class="storage-box" style="margin-top:20px; display:none;"></div>
+      </section>
+
+      <aside class="note">
+        <strong>Attributes demonstrated above:</strong> <code>id</code>, <code>class</code>, <code>name</code>, <code>type</code>, <code>value</code>, <code>placeholder</code>, <code>required</code>, <code>readonly</code>, <code>disabled</code> (see the placeholder option in Program), <code>checked</code>, <code>selected</code>, <code>multiple</code>, <code>min</code>/<code>max</code>/<code>step</code>, <code>action</code>, <code>method</code>.
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>&copy; 2026 Hafiz Faraz Ahmad — HTML Fundamentals Lab</span>
+      <span><a href="https://github.com/baig876561/baig-internship" target="_blank">github.com/baig876561/baig-internship</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

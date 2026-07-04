@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Live reference for HTML tables — thead, tbody, tfoot, th and td.">
+  <title>Tables | HTML Fundamentals Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site">
+    <div class="bar">
+      <div class="brand"><span class="dot"></span> HTML&nbsp;Fundamentals&nbsp;Lab</div>
+      <nav class="main" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="text-structure.html">Text &amp; Structure</a></li>
+          <li><a href="forms.html">Forms</a></li>
+          <li><a href="tables.html" class="active">Tables</a></li>
+          <li><a href="media-api.html">Media &amp; APIs</a></li>
+        </ul>
+      </nav>
+      <a class="cta-btn" href="https://github.com/baig876561/baig-internship" target="_blank">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+
+      <section class="hero" style="padding:36px 40px;">
+        <span class="eyebrow">// Lab 03</span>
+        <h1>Tables</h1>
+        <p class="lead">A real result sheet, structured with <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code> and <code>&lt;tfoot&gt;</code> — the parts that separate a semantic table from a grid of divs.</p>
+      </section>
+
+      <section class="block">
+        <div class="section-head"><span class="chip cyan">TABLE</span><h2>Semester Result Sheet</h2></div>
+        <table>
+          <thead>
+            <tr>
+              <th>Course</th>
+              <th>Credit Hours</th>
+              <th>Marks</th>
+              <th>Grade</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Software Engineering</td><td>3</td><td>88</td><td>A</td></tr>
+            <tr><td>Web Technologies</td><td>3</td><td>91</td><td>A+</td></tr>
+            <tr><td>Linear Algebra</td><td>3</td><td>79</td><td>B+</td></tr>
+            <tr><td>Software Quality Management</td><td>3</td><td>85</td><td>A</td></tr>
+            <tr><td>Software Construction</td><td>3</td><td>82</td><td>A-</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td colspan="2">Total credit hours</td><td colspan="2">15</td></tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section class="block">
+        <div class="section-head"><span class="chip cyan">REF</span><h2>Tag Reference</h2></div>
+        <div class="inspector">
+          <div class="render">
+            <span class="panel-label">Structure</span>
+            <table>
+              <thead><tr><th>Tag</th><th>Purpose</th></tr></thead>
+              <tbody>
+                <tr><td>&lt;table&gt;</td><td>Wraps the whole table</td></tr>
+                <tr><td>&lt;tr&gt;</td><td>One row</td></tr>
+                <tr><td>&lt;th&gt;</td><td>Header cell</td></tr>
+                <tr><td>&lt;td&gt;</td><td>Data cell</td></tr>
+                <tr><td>&lt;thead&gt;</td><td>Groups header rows</td></tr>
+                <tr><td>&lt;tbody&gt;</td><td>Groups body rows</td></tr>
+                <tr><td>&lt;tfoot&gt;</td><td>Groups footer/summary rows</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="code">
+&lt;<span class="tagname">table</span>&gt;
+  &lt;<span class="tagname">thead</span>&gt;
+    &lt;<span class="tagname">tr</span>&gt;&lt;<span class="tagname">th</span>&gt;Course&lt;/<span class="tagname">th</span>&gt;&lt;/<span class="tagname">tr</span>&gt;
+  &lt;/<span class="tagname">thead</span>&gt;
+  &lt;<span class="tagname">tbody</span>&gt;
+    &lt;<span class="tagname">tr</span>&gt;&lt;<span class="tagname">td</span>&gt;SE&lt;/<span class="tagname">td</span>&gt;&lt;/<span class="tagname">tr</span>&gt;
+  &lt;/<span class="tagname">tbody</span>&gt;
+  &lt;<span class="tagname">tfoot</span>&gt;
+    &lt;<span class="tagname">tr</span>&gt;&lt;<span class="tagname">td</span>&gt;Total&lt;/<span class="tagname">td</span>&gt;&lt;/<span class="tagname">tr</span>&gt;
+  &lt;/<span class="tagname">tfoot</span>&gt;
+&lt;/<span class="tagname">table</span>&gt;
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>&copy; 2026 Hafiz Faraz Ahmad — HTML Fundamentals Lab</span>
+      <span><a href="https://github.com/baig876561/baig-internship" target="_blank">github.com/baig876561/baig-internship</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>
